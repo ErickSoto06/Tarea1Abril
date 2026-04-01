@@ -11,12 +11,22 @@ using namespace std;
         return resultado;
     }*/
 
-    void suma (int num1, int num2){
+/* void suma (int num1, int num2){
     int resutado = 0;
+    resutado = num1 + num2;
+    cout << resutado << endl;
+}*/
+void suma (int num1, int num2){
+    int resutado = 0;
+    num1 += 1;
+    num2 += 1;
     resutado = num1 + num2;
     cout << resutado << endl;
 }
 int main (){
-    suma (5, 10);
+    int a = 10, b = 20;
+    suma(a,b);
+    cout << "a :" << a << endl;
+    cout << "b :" << b << endl;
     system("pause");
 }
