@@ -23,19 +23,44 @@ using namespace std;
 //     resutado = num1 + num2;
 //     cout << resutado << endl;
 // }
+
 //metodo de envio por referencia
 
-void suma (int &num1, int &num2){
-    int resutado = 0;
-    num1 += 1;
-    num2 += 1;
-    resutado = num1 + num2;
-    cout << resutado << endl;
-}
+// void suma (int &num1, int &num2){
+//     int resutado = 0;
+//     num1 += 1;
+//     num2 += 1;
+//     resutado = num1 + num2;
+//     cout << resutado << endl;
+// }
+
+// int main (){
+//     int a = 10, b = 20;
+//     suma(a,b);
+//     cout << "a :" << a << endl;
+//     cout << "b :" << b << endl;
+//     system("pause");
+// }
+//estrycturas//
+struct Estudiante{
+    int codigo;
+    string nombre;
+    int nota;
+};
+
 int main (){
-    int a = 10, b = 20;
-    suma(a,b);
-    cout << "a :" << a << endl;
-    cout << "b :" << b << endl;
+    Estudiante Estudiante;
+    cout << "Ingrese el codigo del estudiante: " << endl;
+    cin >> Estudiante.codigo;
+    cin.ignore();
+    cout << "Ingrese el nombre completo del estudiante: " << endl;
+    getline(cin, Estudiante.nombre);
+    cout << "Ingrese la nota del estudiante: " << endl;
+    cin >> Estudiante.nota;
+    cout << "Ingrese la nota del estudiante: " << endl;
+    cin >> Estudiante.nota;
+    cout << "Codigo: " << Estudiante.codigo << endl;
+    cout << "Nombre: " << Estudiante.nombre << endl;
+    cout << "Nota: " << Estudiante.nota << endl;
     system("pause");
 }
