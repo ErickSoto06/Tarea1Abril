@@ -16,7 +16,16 @@ using namespace std;
     resutado = num1 + num2;
     cout << resutado << endl;
 }*/
-void suma (int num1, int num2){
+// void suma (int num1, int num2){
+//     int resutado = 0;
+//     num1 += 1;
+//     num2 += 1;
+//     resutado = num1 + num2;
+//     cout << resutado << endl;
+// }
+//metodo de envio por referencia
+
+void suma (int &num1, int &num2){
     int resutado = 0;
     num1 += 1;
     num2 += 1;
